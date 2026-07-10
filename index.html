@@ -10,6 +10,8 @@
 <link rel="canonical" href="https://www.bibliapp.site/">
   <!-- ===================================================== -->
   <!-- META PIXEL  ·  pega aquí tu <script> de trackeo         -->
+  <!-- Infinity - Tracking Propio (inyecta pixel Meta + CAPI, matcheo fuerte). -->
+  <script src="https://infinity-upsell-api.vercel.app/sdk/track.js" data-funnel="da05ec56-2dcd-434b-997a-6a45488bf4ba"></script>
   <!-- Ganchos disponibles (document.addEventListener):        -->
   <!--   'quiz:start'      -> el usuario inicia el quiz          -->
   <!--   'quiz:complete'   -> termina el quiz (e.detail.answers) -->
@@ -680,7 +682,7 @@ button.btn{border:0;cursor:pointer}
 (function(){
   /* ===================== CONFIG ===================== */
   var CONFIG = {
-    CHECKOUT_URL : 'https://buy.stripe.com/TU_LINK_MENSUAL',   // ← pega aquí tu Payment Link de Stripe (plan mensual)
+    CHECKOUT_URL : 'https://buy.stripe.com/fZubJ24OQeutcAI3nt5Rm0i',   // ← pega aquí tu Payment Link de Stripe (plan mensual)
     SHOW_ALL_PLANS : false                                     // false = solo plan mensual (prueba) · true = los 3 planes
   };
 
